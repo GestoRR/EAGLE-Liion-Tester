@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Liion-Tester-eagle-import") (type "KiCad") (uri "${KIPRJMOD}/Liion-Tester-eagle-import.kicad_sym") (options "") (descr ""))
+)
